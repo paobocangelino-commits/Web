@@ -19,8 +19,14 @@ nav{
     margin-left: 20px;
     white-space: nowrap;
 }
-nav a{
+nav a {
     margin: 0;
+    text-decoration: none;
+    color: #4A3528;
+}
+
+nav a:hover {
+    color: #a66d54;
 }
 main{
     padding: 5% 5%;
