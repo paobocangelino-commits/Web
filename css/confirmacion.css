@@ -36,3 +36,38 @@ main a {
 main a:hover {
     transform: scale(1.08);
 }
+@media screen and (max-width: 360px) {
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-position: center;
+    }
+
+    main {
+        top: 0;
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+        text-align: center;
+        color: white;
+    }
+
+    main h1 {
+        font-size: 28px;
+        color: white;
+    }
+
+    main p {
+        font-size: 16px;
+        color: white;
+    }
+
+    main a {
+        color: white;
+        font-size: 16px;
+    }
+}

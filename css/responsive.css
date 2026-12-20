@@ -1,0 +1,130 @@
+@media screen and (max-width: 360px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        width: 100%;
+    }
+
+    header {
+        width: 100%;
+        flex-direction: column;
+        padding: 15px;
+        margin-bottom: 10px;
+    }
+
+    nav {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    white-space: normal;
+    gap: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    main {
+        width: 100%;
+        padding: 15px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+        header img {
+        width: 120px;
+        height: auto;
+    }
+
+    html, body {
+        width: 100%;
+        min-width: 0;
+    }
+
+    main > img {
+        width: 100%;
+        height: auto;
+    }
+        iframe, video {
+        width: 100%;
+        max-width: 100%;
+    }
+        .sinopsis {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .texto-sinopsis {
+        width: 100%;
+    }
+
+    .fotos-sinopsis {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .fotos-sinopsis img {
+        width: 48%;
+        height: auto;
+    }
+        .actores {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .actores article {
+        width: 100%;
+        text-align: center;
+    }
+
+    .actores img {
+        width: 100%;
+        height: auto;
+    }
+        .premios-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+        .temporadas-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .temporadas-grid a {
+        padding: 8px;
+    }
+        footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    footer p {
+        width: 100%;
+        margin: 0;
+    }
+
+    footer img {
+        max-width: 100px;
+        height: auto;
+    }
+
+}
