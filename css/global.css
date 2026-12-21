@@ -112,7 +112,14 @@ body{
     border-radius: 5px;
     cursor: pointer;
 }
-
+    .lista-capitulos {
+    list-style-type: decimal;
+    padding-left: 25px;
+    font-size: 18px;
+    line-height: 1.8;
+    columns: 2;
+    column-gap: 40px;
+}
 
 
 

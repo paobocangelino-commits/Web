@@ -126,5 +126,10 @@
         max-width: 100px;
         height: auto;
     }
+    @media (max-width: 768px) {
+    .lista-capitulos {
+        columns: 1;
+    }
+}
 
 }
